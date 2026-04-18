@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "401133303385",
+    "project_id": "shebeautyfinal-d9750",
+    "storage_bucket": "shebeautyfinal-d9750.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:401133303385:android:8c887641271a1090d7e348",
+        "android_client_info": {
+          "package_name": "com.example.shebeautyfinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArzhhqP88nUmEVIXINEwaPg4A1-QCWNII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
